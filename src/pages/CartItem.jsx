@@ -11,6 +11,8 @@ export default function CartItem({ product, deleteCart }) {
             setQuantity(quantity - 1);
         }
     }
+
+    const totalPrice = (product.price * quantity).toFixed(2);
     return (
         <div className="cart-item">
             <div className="cart-image">
@@ -19,10 +21,10 @@ export default function CartItem({ product, deleteCart }) {
                     alt={product.name}
                     className="cart-item-image"
                 />
-            </div>
+            
 
 
-            <div className="cart-item-info">
+             <div className="cart-item-info">
                 <h3>{product.name}</h3>
 
                 <p className="cart-category">
@@ -30,10 +32,10 @@ export default function CartItem({ product, deleteCart }) {
                 </p>
 
                 <p className="cart-price">
-                    {product.price} DH
+                    {totalPrice} DH
                 </p>
             </div>
-
+        </div>
             <div className="cart-quantity">
 
                 <button onClick={decreseQuantity}>-</button>
@@ -42,11 +44,13 @@ export default function CartItem({ product, deleteCart }) {
 
                 <button onClick={increseQuantity}>+</button>
 
+                 <button className="delete-product" onClick={() => deleteCart(product.id)}>
+                <FaTrash />
+                </button>
+
             </div>
 
-            <button className="delete-product" onClick={() => deleteCart(product.id)}>
-                <FaTrash />
-            </button>
+           
 
         </div>
     );

@@ -14,8 +14,8 @@ return (
 
         <ul className="navbar-menu">
           <li><a href="/">Home</a></li>
-          <li><a href="/products">Products</a></li>
-          <li><a href="/about">About</a></li>
+          <li><Link to="/products">Products</Link></li>
+          <li><Link to="/about">About</Link></li>
           <input
           type="text"
           placeholder="Search..."

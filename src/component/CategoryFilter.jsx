@@ -1,11 +1,9 @@
 import { useState } from 'react';
 import ProductCard from './ProductCard';
 
-// 👈 استقبلنا الـ products الديناميكية هنا وحيدنا الـ import القديم
 function CategoryFilter({ products, addCart, deleteCartItem }) {
   const [categories, setCategories] = useState("All");   
 
-  // 👈 دابا الفلترة كتقرأ من الـ products لي جاية من الـ State
   const filterCategory = categories === "All" 
     ? products 
     : products.filter((product) => product.category === categories);

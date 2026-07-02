@@ -7,8 +7,10 @@ import Navbar from './component/Navbar'
 import CategoryFilter from './component/CategoryFilter'
 import ProductList from './component/ProductList'
 import Cart from './pages/Cart'
+import About from './pages/About'
 import { Route, Routes } from 'react-router-dom'
 import { products as initialProducts } from './assets/Data/ListProducts'
+import Home from './pages/Home'
 function App() {
 
   const [cart, setCart] = useState([]);
@@ -33,10 +35,12 @@ function App() {
       <Navbar cartCount={cart.length} />
       <Routes>
         <Route
-          path="/"
+          path="/products"
           element={<ProductList products={productsList} addCart={addToCart} deleteCartItem={deleteProductFromList} />}
         />
         <Route path="/cart" element={<Cart cartItems={cart} deleteCart={deleteCart} />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/" element={<Home />} />
       </Routes>
 
 
