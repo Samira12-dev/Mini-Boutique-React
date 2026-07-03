@@ -366,15 +366,120 @@ body {
   min-width: 20px;
   text-align: center;
 }
-
 /* ================= FOOTER ================= */
 
 .footer {
   margin-top: 60px;
-  padding: 30px;
-  text-align: center;
-  background: white;
-  color: var(--text-secondary);
+  background: rgb(19, 19, 84);
+  color: #fff;
+  padding: 50px 8%;
+}
+
+.footer-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-card-item {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-card-item h4 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.footer-card-item h4 span {
+  color:var(--primary);
+}
+
+.footer-card-item p {
+  line-height: 1.8;
+  color: #dcdcdc;
+  margin-bottom: 10px;
+}
+
+/* Navigation */
+
+.footer-card-item ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-card-item ul li {
+  margin-bottom: 12px;
+}
+
+/* Links */
+
+.footer-card-item a {
+  display: block;
+  text-decoration: none;
+  color: #dcdcdc;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.footer-card-item a:hover {
+  color: #ff9800;
+}
+
+/* Social Icons */
+
+.social-iconss {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.social-iconss a {
+  width: 42px;
+  height: 42px;
+  background: #fff;
+  color: rgb(19, 19, 84);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-iconss a:hover {
+  background: #ff9800;
+  color: #fff;
+  transform: translateY(-4px);
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .footer-items {
+    gap: 30px;
+  }
+
+  .footer-card-item {
+    flex: 0 0 calc(50% - 15px);
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 25px;
+  }
+
+  .footer-items {
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .footer-card-item {
+    width: 100%;
+  }
 }
 
 /* ================= RESPONSIVE ================= */
@@ -938,6 +1043,10 @@ margin-bottom: 20px;
   border-radius:10px;
   margin-bottom:15px;
 }
+
+/************* FOOTER *************/
+
+
 
 /************* RESPONSIVE *************/
 

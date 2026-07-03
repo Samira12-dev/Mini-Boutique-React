@@ -6,6 +6,7 @@ import './App.css'
 import Navbar from './component/Navbar'
 import CategoryFilter from './component/CategoryFilter'
 import ProductList from './component/ProductList'
+import Footer from './component/Footer'
 import Cart from './pages/Cart'
 import About from './pages/About'
 import { Route, Routes } from 'react-router-dom'
@@ -42,6 +43,7 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/" element={<Home />} />
       </Routes>
+      <Footer/>
 
 
 
