@@ -13,8 +13,9 @@ return (
         </div>
 
         <ul className="navbar-menu">
-          <li><a href="/">Home</a></li>
+          <li><Link to="/">Home</Link></li>
           <li><Link to="/products">Products</Link></li>
+          <li><Link to="/addproduct">Add Product</Link></li>
           <li><Link to="/about">About</Link></li>
           <input
           type="text"

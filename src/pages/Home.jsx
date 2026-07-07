@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 export default function Home() {
     return (
         <>
@@ -5,7 +6,7 @@ export default function Home() {
                 <div className="home-store">
                     <h1>Welcome to Our <span>Online</span> Store</h1>
                     <p>Discover a wide range of products and enjoy a seamless shopping experience.</p>
-                    <a href="/products" className="btn btn-primary">Shop Now</a>
+                    <Link to="/products" className="btn btn-primary">Shop Now</Link>
                 </div>
                 <img src="../src/assets/Img/shp.jpg" alt="Store" />
             </div>
