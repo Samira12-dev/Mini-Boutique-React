@@ -3,6 +3,11 @@ import {products} from '../assets/Data/ListProducts'
 
 
 export default function Cart( {cartItems,deleteCart}) {
+
+  const subtotal= cartItems.reduce((total, product)=>
+  total + product.price,0)
+  const tax= 10;
+  const total= subtotal + tax;
   return (
     <section className="cart">
       <div className="cart-left">
@@ -20,7 +25,7 @@ export default function Cart( {cartItems,deleteCart}) {
 
         <div className="summary-row">
           <span>Subtotal</span>
-          <span>1,250 DH</span>
+          <span>{subtotal} DH</span>
         </div>
 
         <div className="summary-row">
@@ -30,14 +35,14 @@ export default function Cart( {cartItems,deleteCart}) {
 
         <div className="summary-row">
           <span>Tax</span>
-          <span>50 DH</span>
+          <span>{tax} DH</span>
         </div>
 
         <hr />
 
         <div className="summary-total">
           <span>Total</span>
-          <span>1,300 DH</span>
+          <span>{total} DH</span>
         </div>
 
         <button className="checkout-btn">
